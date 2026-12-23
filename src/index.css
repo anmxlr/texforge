@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Clean scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(161, 161, 170, 0.4);
+}
+
+/* CodeMirror sizing & styling */
+.cm-editor {
+  height: 100%;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.cm-editor.cm-focused {
+  outline: none;
+}
+
+.cm-scroller {
+  overflow: auto;
+  line-height: 1.6;
+}
+
+.cm-gutters {
+  border-right: 1px solid rgba(63, 63, 70, 0.45) !important;
+}
+
+.cm-activeLine {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+.cm-error-line {
+  background-color: rgba(239, 68, 68, 0.16) !important;
+}

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Personal resume files & uploaded assets (keep your personal data private!)
+workspace/*
+!workspace/.gitkeep
+!workspace/resume.example.tex
+
+# LaTeX build artifacts
+.build/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.bbl
+*.blg
+*.pdf
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

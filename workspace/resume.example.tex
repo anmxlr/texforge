@@ -1,0 +1,67 @@
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{geometry}
+\geometry{left=0.55in,right=0.55in,top=0.5in,bottom=0.5in}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\Huge \scshape Your Name} \\ \vspace{4pt}
+  \small
+  City, Country $|$
+  \href{mailto:you@example.com}{you@example.com} $|$
+  \href{https://linkedin.com/in/yourhandle}{linkedin.com/in/yourhandle} $|$
+  \href{https://github.com/yourhandle}{github.com/yourhandle}
+\end{center}
+
+%----------EXPERIENCE----------
+\section{Experience}
+  \textbf{Software Engineer} \hfill Jan 2024 -- Present \\
+  \textit{Example Company} \hfill Remote
+  \begin{itemize}[leftmargin=0.18in, nosep]
+    \item Built scalable full-stack features serving 50k+ monthly active users with 99.9\% uptime.
+    \item Reduced API p95 latency by 38\% through query optimization and Redis caching.
+    \item Automated CI/CD workflows and code review checks, cutting deployment time in half.
+  \end{itemize}
+  \vspace{6pt}
+
+  \textbf{Software Engineering Intern} \hfill May 2023 -- Aug 2023 \\
+  \textit{Another Company} \hfill City, Country
+  \begin{itemize}[leftmargin=0.18in, nosep]
+    \item Implemented real-time analytics dashboard using React, TypeScript, and PostgreSQL.
+    \item Collaborated with product and design teams to ship 4 user-facing features on schedule.
+  \end{itemize}
+
+%----------PROJECTS----------
+\section{Projects}
+  \textbf{Project Name} $|$ \textit{TypeScript, React, PostgreSQL} \hfill 2025
+  \begin{itemize}[leftmargin=0.18in, nosep]
+    \item Short, concrete description of what you built and the measurable outcome.
+    \item Key technical decision, constraint, or scale metric.
+  \end{itemize}
+
+%----------EDUCATION----------
+\section{Education}
+  \textbf{University Name} \hfill 2020 -- 2024 \\
+  \textit{B.S. in Computer Science} \hfill GPA: 3.8/4.0
+
+%----------SKILLS----------
+\section{Technical Skills}
+  \textbf{Languages:} TypeScript, JavaScript, Python, SQL, C++, LaTeX \\
+  \textbf{Frameworks \& Tools:} React, Node.js, Express, Tailwind CSS, Docker, Git, PostgreSQL
+
+\end{document}
