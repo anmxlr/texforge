@@ -1,19 +1,24 @@
 # TexForge
 
-Local LaTeX resume editor with live reload and PDF preview.
+Local LaTeX editor with live reload and PDF preview. Works for papers, reports, resumes, CVs, Beamer slides, and multi-file projects.
 
-Files live in `workspace/`. Your IDE's AI agent (Cursor, Claude Code, Antigravity, Copilot, etc.) can edit `workspace/resume.tex` directly while you view changes and the compiled PDF at `http://localhost:3141`.
+Files live in `workspace/`. Your IDE's AI agent (Cursor, Claude Code, Antigravity, Copilot, etc.) can edit any `.tex`, `.bib`, `.cls`, or `.sty` file directly while you view changes and the compiled PDF at `http://localhost:3141`.
 
 ## Setup
 
 ```bash
 npm install
-cp workspace/resume.example.tex workspace/resume.tex
 npm run build
 npm start
 ```
 
 Open `http://localhost:3141`.
+
+A starter example is included at `workspace/resume.example.tex` — copy it or drop in your own project:
+
+```bash
+cp workspace/resume.example.tex workspace/resume.tex
+```
 
 For development with hot reload:
 
@@ -21,17 +26,17 @@ For development with hot reload:
 npm run dev
 ```
 
-## Importing an existing resume
+## Importing an existing project
 
 Drop `.tex`, `.cls`, `.sty`, `.bib`, image files, or an Overleaf `.zip` export onto the window, or click **Import**. You can also place files directly in `workspace/`.
 
 ## How AI editing works
 
 1. Open `http://localhost:3141`.
-2. Ask the AI agent in your IDE to edit `workspace/resume.tex` (for example, tailoring bullets for a job description or adjusting spacing to fit one page).
-3. TexForge watches `workspace/` over WebSocket, reloads the file if there are no unsaved editor changes, and recompiles when **Auto-compile** is enabled.
+2. Ask the AI agent in your IDE to edit files in `workspace/` (e.g., drafting sections, fixing LaTeX errors, formatting tables, adjusting spacing, or tailoring a document).
+3. TexForge watches `workspace/` over WebSocket, reloads modified files if there are no unsaved editor changes, and recompiles when **Auto-compile** is enabled.
 
-Use **Copy path** in the sidebar to grab the absolute path of the active file. To keep multiple resume versions, store multiple `.tex` files in `workspace/` and click the star icon next to the one you want to compile.
+Use **Copy path** in the sidebar to grab the absolute path of the active file. To work with multiple root `.tex` documents in the same workspace, click the star icon next to the one you want to compile.
 
 ## Compilers
 
@@ -50,7 +55,7 @@ With **Auto** selected, TexForge uses the first local compiler it finds and fall
 
 ## Privacy
 
-`.gitignore` excludes everything in `workspace/` except `.gitkeep` and `resume.example.tex`, so personal `.tex` files, assets, and compiled `.pdf` outputs are not committed.
+`.gitignore` excludes everything in `workspace/` except `.gitkeep` and `resume.example.tex`, so personal documents, assets, and compiled `.pdf` outputs are not committed.
 
 ## License
 

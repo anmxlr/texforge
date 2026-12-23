@@ -415,6 +415,6 @@ if (fs.existsSync(DIST_DIR)) {
 }
 
 server.listen(PORT, () => {
-  console.log(`\n  TexForge LaTeX Resume Editor server running at http://localhost:${PORT}`);
-  console.log(`  Workspace folder (point your AI agent here): ${WORKSPACE_DIR}\n`);
+  console.log(`\n  TexForge LaTeX Editor running at http://localhost:${PORT}`);
+  console.log(`  Workspace directory: ${WORKSPACE_DIR}\n`);
 });

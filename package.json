@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Local Overleaf-like LaTeX resume editor with live AI-agent file sync",
+  "description": "Local LaTeX editor with live reload and PDF preview for IDE AI agents",
   "scripts": {
     "dev": "concurrently -k -n SERVER,CLIENT -c cyan,magenta \"node server/index.js\" \"vite\"",
     "dev:server": "node server/index.js",

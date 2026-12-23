@@ -530,7 +530,7 @@ export default function App() {
                   )
                 ) : (
                   <div className="h-full flex flex-col items-center justify-center text-zinc-500 text-xs gap-2 p-6 text-center">
-                    <p>Select a file from the left sidebar or import your existing LaTeX resume.</p>
+                    <p>Select a file from the left sidebar or import your existing LaTeX project.</p>
                     <button
                       onClick={() => fileInputRef.current?.click()}
                       className="px-3 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white font-medium"
@@ -586,7 +586,7 @@ export default function App() {
         <div className="fixed inset-0 z-50 bg-zinc-950/80 backdrop-blur-sm flex items-center justify-center pointer-events-none">
           <div className="border-2 border-dashed border-emerald-400 rounded-xl px-12 py-10 text-center bg-zinc-900/90">
             <FileUp className="w-10 h-10 text-emerald-400 mx-auto mb-3" />
-            <p className="text-base font-semibold text-zinc-100">Drop your LaTeX resume here</p>
+            <p className="text-base font-semibold text-zinc-100">Drop your LaTeX files here</p>
             <p className="text-xs text-zinc-400 mt-1">
               Supports .tex, .cls, .sty, .bib, images, or full Overleaf .zip exports
             </p>

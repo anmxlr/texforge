@@ -85,7 +85,7 @@ export default function PdfPreview({ pdfUrl, compiling, lastError, onCompile, du
           <iframe
             key={pdfUrl}
             src={`${pdfUrl}#toolbar=0&navpanes=0&zoom=${zoom}`}
-            title="Compiled Resume PDF"
+            title="Compiled PDF"
             className="w-full h-full border-0 bg-white"
           />
         ) : lastError ? (
